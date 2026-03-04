@@ -8,3 +8,4 @@ report ztest_abapgit_base.
 Write:/ 'Test for ABAPGITXYZ'.
 Write:/ '16.02.2026 GIT'.
 Write:/ '123456789'.
+Write:/ '123'.
